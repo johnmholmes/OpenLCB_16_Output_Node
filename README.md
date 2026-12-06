@@ -1,4 +1,7 @@
 # LCC_16_Output_Node
+
+## Do not use version 4 of the ESP32 board manager it will cause the sketch to fail under Can Bus
+
 ESP32 Devkit 1 A basic 16 output node offering a number of actions per pin
 
 **Disclaimer and Limitation of Liability**
